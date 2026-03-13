@@ -1,0 +1,50 @@
+{
+  "description": "机器人音色配置模板 - 请复制此文件为 bot-voice-config.json 并填入实际配置",
+  "default_speaker": "ICL_zh_female_xiangliangya_v1_tob",
+  "default_speaker_name": "邪魅御姐",
+  "bot_speakers": {
+    "桃桃": "ICL_zh_female_xiangliangya_v1_tob",
+    "虾仔": "saturn_zh_female_tiaopigongzhu_tob"
+  },
+  "available_speakers": [
+    {
+      "id": "ICL_zh_female_xiangliangya_v1_tob",
+      "name": "邪魅御姐",
+      "style": "成熟魅惑",
+      "gender": "female"
+    },
+    {
+      "id": "saturn_zh_female_tiaopigongzhu_tob",
+      "name": "调皮公主",
+      "style": "可爱俏皮",
+      "gender": "female"
+    },
+    {
+      "id": "zh_female_tianmeitaozi_uranus_bigtts",
+      "name": "甜美桃子",
+      "style": "甜美温柔",
+      "gender": "female"
+    },
+    {
+      "id": "zh_male_beijingxiaoye_emo_v2_mars_bigtts",
+      "name": "北京小爷",
+      "style": "emo 北京腔",
+      "gender": "male"
+    },
+    {
+      "id": "zh_male_ruyayichen_uranus_bigtts",
+      "name": "儒雅逸辰",
+      "style": "儒雅绅士",
+      "gender": "male"
+    }
+  ],
+  "feishu": {
+    "app_id": "请填入你的飞书 App ID",
+    "app_secret": "请填入你的飞书 App Secret",
+    "default_user_id": "请填入你的飞书用户 ID"
+  },
+  "volcengine": {
+    "api_key": "请填入你的火山引擎 API Key",
+    "resource_id": "volc.service_type.10029"
+  }
+}
